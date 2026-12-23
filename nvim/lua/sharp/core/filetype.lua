@@ -32,3 +32,11 @@ local ansible_filetype = {
 }
 
 vim.filetype.add(ansible_filetype)
+
+local sarif_filetype = {
+    extension = {
+        sarif = "json",
+    },
+}
+
+vim.filetype.add(sarif_filetype)
