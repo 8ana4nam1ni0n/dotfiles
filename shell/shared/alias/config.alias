@@ -2,6 +2,8 @@
 
 alias config-nvim="go-to-dotfiles nvim"
 alias config-i3="go-to-dotfiles i3/config"
+alias config-sway="go-to-dotfiles wayland/sway/config"
+alias config-waybar="go-to-dotfiles wayland/waybar/config.jsonc"
 alias config-tmux="go-to-dotfiles tmux"
 alias config-zellij="go-to-dotfiles zellij"
 alias config-alias="go-to-dotfiles shell/shared/alias"

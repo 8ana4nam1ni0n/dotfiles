@@ -6,12 +6,44 @@ export TOOL_PATH=$HOME/Tools
 ################################################################################
 # nvm - Node Version Manager
 ################################################################################
-[ -d "$XDG_CONFIG_HOME/nvm" ] \
-    && export NVM_DIR="$HOME/.config/nvm" \
-    || [ -d "$HOME/.nvm" ] && export NVM_DIR="$HOME/.nvm"
+if [ -d "$XDG_CONFIG_HOME/nvm" ]; then
+    export NVM_DIR="$HOME/.config/nvm"
+elif [ -d "$HOME/.nvm" ]; then
+    export NVM_DIR="$HOME/.nvm"
+fi
 
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+# starts lazy loading to speed up shell initialization
+_load_nvm() {
+    unset -f nvm node npm npx corepack _load_nvm
+    [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
+    [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+}
+
+nvm() {
+    _load_nvm
+    nvm "@"
+}
+
+node() {
+    _load_nvm
+    node "@"
+}
+
+npm() {
+    _load_nvm
+    npm "@"
+}
+
+npx() {
+    _load_nvm
+    npx "@"
+}
+
+corepack() {
+    _load_nvm
+    corepack "@"
+}
+
 
 ################################################################################
 # pyenv - Python Version Manger
