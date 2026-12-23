@@ -3,56 +3,59 @@
 /* Global UI -------------------------------------------------------------- */
 
 * {
-    font-family: "Symbols Nerd Font Mono", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
-    font-size: 15px;
+  font-family:
+    "Symbols Nerd Font Mono", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
 }
 
 window#waybar {
-    background-color: @base;
-    /* border-bottom: 2px solid @highlightMed; */
-    color: @text;
+  background-color: @base;
+  /* border-bottom: 2px solid @highlightMed; */
+  color: @text;
 }
 
 /* Optional: fade when hidden */
-window#waybar.hidden { opacity: 0.2; }
+window#waybar.hidden {
+  opacity: 0.2;
+}
 
 /* Buttons -------------------------------------------------------------- */
 
 button {
-    background: transparent;
-    border: none;
-    border-radius: 0px;
-    box-shadow: inset 0 -2px transparent;
-    transition: 0.2s;
+  background: transparent;
+  border: none;
+  border-radius: 0px;
+  box-shadow: inset 0 -2px transparent;
+  transition: 0.2s;
 }
 
 button:hover {
-    background-color: @highlightLow;
-    box-shadow: inset 0 -2px @foam;
+  background-color: @highlightLow;
+  box-shadow: inset 0 -2px @foam;
 }
 
 /* Workspaces ----------------------------------------------------------- */
 
 #workspaces button {
-    padding: 0 7px;
-    background-color: @surface;
-    color: @subtle;
+  padding: 0 7px;
+  background-color: @surface;
+  color: @subtle;
 }
 
 #workspaces button:hover {
-    background-color: @highlightLow;
-    color: @text;
+  background-color: @highlightLow;
+  color: @text;
 }
 
 #workspaces button.focused {
-    /* background-color: @foam; */
-    color: @iris;
-    box-shadow: inset 0 -2px @iris;
+  /* background-color: @foam; */
+  color: @iris;
+  box-shadow: inset 0 -2px @iris;
 }
 
 #workspaces button.urgent {
-    background-color: @love;
-    color: @base;
+  background-color: @love;
+  color: @base;
 }
 
 /* Generic module styling ----------------------------------------------- */
@@ -76,150 +79,211 @@ button:hover {
 #power-profiles-daemon,
 #mpd,
 #language,
+#custom-notification,
 #keyboard-state {
-    padding: 0 10px;
-    margin: 2px 0px;
-    border-radius: 0px;
-    background-color: @surface;
-    color: @text;
-    font-weight: 600;
+  padding: 0 10px;
+  margin: 2px 0px;
+  border-radius: 0px;
+  background-color: @surface;
+  color: @text;
+  font-weight: 600;
 }
 
 /* Module-specific theming ---------------------------------------------- */
 
 #clock {
-    background-color: transparent;
-    color: @subtle;
+  background-color: transparent;
+  color: @subtle;
 }
 
-#battery { background-color: @overlay; }
-#battery.charging, #battery.plugged {
-    background-color: @pine;
-    color: @base;
+#battery {
+  background-color: @overlay;
+}
+#battery.charging,
+#battery.plugged {
+  background-color: @pine;
+  color: @base;
 }
 #battery.critical:not(.charging) {
-    background-color: @love;
-    color: @base;
+  background-color: @love;
+  color: @base;
 }
 
 #cpu {
-    background-color: @pine;
-    color: @base;
+  background-color: @pine;
+  color: @base;
 }
 
 #memory {
-    background-color: @iris;
-    color: @base;
+  background-color: @iris;
+  color: @base;
 }
 
 #disk {
-    background-color: @highlightMed;
+  background-color: @highlightMed;
 }
 
 #backlight {
-    background-color: @rose;
-    color: @base;
+  background-color: @rose;
+  color: @base;
 }
 
 #network {
-    background-color: @foam;
-    color: @base;
+  background-color: @foam;
+  color: @base;
 }
 #network.disconnected {
-    background-color: @love;
-    color: @base;
+  background-color: @love;
+  color: @base;
 }
 
 #pulseaudio {
-    background-color: @gold;
-    color: @base;
+  background-color: @gold;
+  color: @base;
 }
 #pulseaudio.muted {
-    background-color: @highlightMed;
-    color: @subtle;
+  background-color: @highlightMed;
+  color: @subtle;
 }
 
 #wireplumber {
-    background-color: @rose;
-    color: @base;
+  background-color: @rose;
+  color: @base;
 }
 #wireplumber.muted {
-    background-color: @love;
+  background-color: @love;
 }
 
 #custom-media {
-    background-color: @foam;
-    color: @base;
+  background-color: @foam;
+  color: @base;
 }
 
 #temperature {
-    background-color: @gold;
-    color: @base;
+  background-color: @gold;
+  color: @base;
 }
 #temperature.critical {
-    background-color: @love;
-    color: @base;
+  background-color: @love;
+  color: @base;
 }
 
 #tray {
-    background-color: @overlay;
+  background-color: @overlay;
 }
 
 #mpd {
-    background-color: @pine;
-    color: @base;
+  background-color: @pine;
+  color: @base;
 }
 #mpd.disconnected {
-    background-color: @love;
+  background-color: @love;
 }
 #mpd.stopped {
-    background-color: @highlightMed;
+  background-color: @highlightMed;
 }
 #mpd.paused {
-    background-color: @gold;
-    color: @base;
+  background-color: @gold;
+  color: @base;
 }
 
 /* Language & Keyboard --------------------------------------------------- */
 
 #language {
-    background-color: @highlightMed;
-    color: @text;
+  background-color: @highlightMed;
+  color: @text;
 }
 
 #keyboard-state {
-    background-color: @highlightMed;
-    color: @text;
+  background-color: @highlightMed;
+  color: @text;
 }
 
 #keyboard-state > label.locked {
-    background-color: @highlightHigh;
+  background-color: @highlightHigh;
 }
 
 /* Scratchpad ------------------------------------------------------------ */
 
 #scratchpad {
-    background-color: @highlightLow;
+  background-color: @highlightLow;
 }
 #scratchpad.empty {
-    background-color: transparent;
+  background-color: transparent;
 }
 
 /* Privacy --------------------------------------------------------------- */
 
 #privacy-item {
-    padding: 0 5px;
-    color: @text;
-    border-radius: 4px;
+  padding: 0 5px;
+  color: @text;
+  border-radius: 4px;
 }
-#privacy-item.screenshare { background-color: @love; }
-#privacy-item.audio-in    { background-color: @pine; }
-#privacy-item.audio-out   { background-color: @foam; }
+#privacy-item.screenshare {
+  background-color: @love;
+}
+#privacy-item.audio-in {
+  background-color: @pine;
+}
+#privacy-item.audio-out {
+  background-color: @foam;
+}
 
 /* Mode ------------------------------------------------------------------ */
 
 #mode {
-    background-color: @highlightMed;
-    color: @text;
+  background-color: @highlightMed;
+  color: @text;
 }
 
+#custom-recording {
+  font-weight: bold;
+  padding: 0 10px;
+  color: @love;
+}
+
+#custom-notification {
+  font-weight: bold;
+  color: @love;
+}
+
+#custom-vpn {
+  padding: 0 8px;
+  color: @muted;
+}
+
+#custom-vpn.connected {
+  color: @foam;
+}
+
+#custom-vpn.disconnected {
+  color: @love;
+}
+
+#custom-vpn:hover {
+  background-color: @highlightMed;
+  color: @text;
+}
+
+/* Audio output indicator */
+#custom-audio-output {
+  padding: 0 10px;
+  font-size: 16px;
+  color: @text;
+  transition: color 0.2s ease;
+}
+
+/* Headphones — Iris */
+#custom-audio-output.headphones {
+  color: @iris;
+}
+
+/* Speakers — Foam */
+#custom-audio-output.speakers {
+  color: @foam;
+}
+
+/* Unknown output — Love */
+#custom-audio-output.unknown {
+  color: @love;
+}

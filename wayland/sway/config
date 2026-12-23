@@ -174,7 +174,7 @@ input * xkb_options "ctrl:nocaps"
 
     # Show the next scratchpad window or hide the focused scratchpad window.
     # If there are multiple scratchpad windows, this command cycles through them.
-    bindsym $mod+minus scratchpad show
+    bindsym $mod+minus exec ~/.local/bin/scratchpad-menu
 
 # Resizing containers:
 
@@ -209,6 +209,8 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86AudioLowerVolume exec wpctl set-volume @DEFAULT_SINK@ 5%-
     bindsym --locked XF86AudioRaiseVolume exec wpctl set-volume @DEFAULT_SINK@ 5%+
     bindsym --locked XF86AudioMicMute exec wpctl set-source-mute @DEFAULT_SOURCE@ toggle
+
+    bindsym F4 exec "$HOME/.local/bin/audio-toggle toggle"
 
     # Special keys to adjust brightness via brightnessctl
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
@@ -294,6 +296,7 @@ client.background        $base
 
 # app windows float config
 for_window [app_id="org.pulseaudio.pavucontrol"] floating enable
+for_window [title="Authentication Required"] floating enable
 
 # --------------------------------------------------------
 # Portal Configuration & Startup Fixes (Use /usr/libexec/ paths)
